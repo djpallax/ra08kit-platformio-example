@@ -38,13 +38,18 @@ On Linux you may need serial permissions (example):
 Clone this repo:
 
 ```bash
-git clone https://github.com/djpallax/ra08-platformio-example.git
-cd ra08-platformio-example
-````
+git clone https://github.com/djpallax/ra08kit-platformio-example.git
+```
+or:
+```bash
+git clone git@github.com:djpallax/ra08kit-platformio-example.git
+```
+
 
 Open with VS Code, wait for PlatformIO to load and click on Build, or just type:
 
 ```bash
+cd ra08kit-platformio-example
 pio run
 ```
 
