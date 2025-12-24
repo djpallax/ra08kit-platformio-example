@@ -67,7 +67,7 @@ This uses the UART flashing flow integrated in the custom platform (similar to A
 
 ---
 
-## 4) Serial monitor
+## Serial monitor
 
 ```bash
 pio device monitor
@@ -81,7 +81,7 @@ The monitor settings are already configured in `platformio.ini`:
 
 ---
 
-## 5) Optional build flags
+## Optional build flags
 
 In `platformio.ini`:
 
